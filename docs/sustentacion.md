@@ -1,14 +1,22 @@
 # Sustentación de DataSalud Perú
 
+## Equipo y docente
+
+- **Robinson Santisteban**
+- **Diego Yzarra**
+- **Jazmin Canchari**
+
+**Docente:** Hugo Alejandro Mamanchura Lima.
+
 Duración propuesta: 15 minutos y 5 de preguntas. Reparto sugerido para el ensayo. Cada integrante prepara dos bloques y dos decisiones técnicas con una alternativa descartada. Abrir el panel y SQL Server con la base DataSalud_EF desplegada antes de empezar.
 
 | Tiempo | Integrante | Demostración y frase de apoyo |
 | --- | --- | --- |
-| 0–2 min | Robinson | Mostrar los dos archivos fuente. «La DIRESA necesita distinguir qué se notificó, dónde y cuándo. Con el código de subregión recuperamos las 106 945 claves originales. Si lo quitamos solo quedan 104 436 combinaciones». |
-| 2–5 min | Robinson | En SSMS ejecutar los dos primeros bloques de SQL/06_demostracion.sql. Explicar cero altas al repetir y las tres filas de auditoría. Cerrar con 748 615 hechos y 677 IPRESS. |
-| 5–8 min | Jazmin | Ejecutar el tercer bloque. El analista consulta el DW y recibe error 229 al intentar modificar morbilidad. Mostrar la cadena FULL y DIFFERENTIAL y la restauración ONLINE con DBCC CHECKDB. Explicar quién se perjudica si un reporte se altera o deja de estar disponible. |
-| 8–11 min | Diego | Abrir BI/Panel_DataSalud.html. Presentar los cuatro KPI sanitarios: neumonía en menores de 5 años (32 855), neumonía en personas de 60 años a más (17 600), hospitalizaciones en menores de 5 años (10 921) y defunciones en personas de 60 años a más (2 694). Después elegir neumonía en menores de cinco años y desagregar a provincia/distrito de Trujillo: 32 855, 16 257 y 9 569; en 2024, 71. Aclarar que son conteos de notificaciones, no tasas ni personas únicas. |
-| 11–13 min | Diego y Jazmin | Abrir BigData/analisis.ipynb y Evidencias/comparacion.json. Demostrar igualdad de los 26 grupos. SQL Server y Spark midieron la misma consulta con una corrida de calentamiento y cinco repeticiones. Explicar el alcance local. |
+| 0–2 min | Robinson Santisteban | Mostrar los dos archivos fuente. «La DIRESA necesita distinguir qué se notificó, dónde y cuándo. Con el código de subregión recuperamos las 106 945 claves originales. Si lo quitamos solo quedan 104 436 combinaciones». |
+| 2–5 min | Robinson Santisteban | En SSMS ejecutar los dos primeros bloques de SQL/06_demostracion.sql. Explicar cero altas al repetir y las tres filas de auditoría. Cerrar con 748 615 hechos y 677 IPRESS. |
+| 5–8 min | Jazmin Canchari | Ejecutar el tercer bloque. El analista consulta el DW y recibe error 229 al intentar modificar morbilidad. Mostrar la cadena FULL y DIFFERENTIAL y la restauración ONLINE con DBCC CHECKDB. Explicar quién se perjudica si un reporte se altera o deja de estar disponible. |
+| 8–11 min | Diego Yzarra | Abrir BI/Panel_DataSalud.html. Presentar los cuatro KPI sanitarios: neumonía en menores de 5 años (32 855), neumonía en personas de 60 años a más (17 600), hospitalizaciones en menores de 5 años (10 921) y defunciones en personas de 60 años a más (2 694). Después elegir neumonía en menores de cinco años y desagregar a provincia/distrito de Trujillo: 32 855, 16 257 y 9 569; en 2024, 71. Aclarar que son conteos de notificaciones, no tasas ni personas únicas. |
+| 11–13 min | Diego Yzarra y Jazmin Canchari | Abrir BigData/analisis.ipynb y Evidencias/comparacion.json. Demostrar igualdad de los 26 grupos. SQL Server y Spark midieron la misma consulta con una corrida de calentamiento y cinco repeticiones. Explicar el alcance local. |
 | 13–15 min | Equipo | Justificar el modelo Kimball y el uso restringido de MongoDB. Mostrar un documento provincial real. Cerrar con la decisión de conservar los campos IPRESS desconocidos y el resguardo de celdas pequeñas al escalar. |
 | 15–20 min | Equipo | Responder con la decisión, un dato de la prueba, una alternativa descartada y la condición que haría reconsiderarla. |
 
@@ -28,9 +36,9 @@ Duración propuesta: 15 minutos y 5 de preguntas. Reparto sugerido para el ensay
 
 | Integrante | Bloques que debe dominar | Decisiones y alternativas que debe justificar |
 | --- | --- | --- |
-| Robinson | Fuentes, automatización SQL y ETL/DW | Reglas en base de datos frente a validación solo en aplicación; clave con SubRegNt frente a omitir subregión; Kimball frente a Inmon. |
-| Jazmin | Seguridad, respaldos y MongoDB | Roles diferenciados frente a permisos amplios; FULL + diferencial frente a copia única; MongoDB con usuario autenticado para resúmenes frente a una instancia sin control de acceso; demostrar `connectionStatus` y no exponer credenciales. |
-| Diego | Dashboard, OLAP y Spark | KPI por indicador frente a suma transversal; filtros y drill-down frente a tablas estáticas; SQL Server frente a Spark según volumen y latencia. |
+| Robinson Santisteban | Fuentes, automatización SQL y ETL/DW | Reglas en base de datos frente a validación solo en aplicación; clave con SubRegNt frente a omitir subregión; Kimball frente a Inmon. |
+| Jazmin Canchari | Seguridad, respaldos y MongoDB | Roles diferenciados frente a permisos amplios; FULL + diferencial frente a copia única; MongoDB con usuario autenticado para resúmenes frente a una instancia sin control de acceso; demostrar `connectionStatus` y no exponer credenciales. |
+| Diego Yzarra | Dashboard, OLAP y Spark | KPI por indicador frente a suma transversal; filtros y drill-down frente a tablas estáticas; SQL Server frente a Spark según volumen y latencia. |
 
 ## Tres decisiones con métricas para comunicar
 
