@@ -1,0 +1,4 @@
+pymssql==2.4.6
+pymongo==4.20.2
+pyspark==4.0.1
+jupyterlab>=4,<5

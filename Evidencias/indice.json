@@ -1,0 +1,124 @@
+{
+  "antes": {
+    "corridas_ms": [
+      33.467,
+      33.708,
+      32.069,
+      32.358,
+      31.818
+    ],
+    "mediana_ms": 32.358,
+    "resultados": [
+      {
+        "Departamento": "LA LIBERTAD",
+        "Indicador": "defunciones_60mas",
+        "Filas": 4419,
+        "Suma": 175
+      },
+      {
+        "Departamento": "LA LIBERTAD",
+        "Indicador": "defunciones_men5",
+        "Filas": 4419,
+        "Suma": 10
+      },
+      {
+        "Departamento": "LA LIBERTAD",
+        "Indicador": "hospitalizados_60mas",
+        "Filas": 4419,
+        "Suma": 654
+      },
+      {
+        "Departamento": "LA LIBERTAD",
+        "Indicador": "hospitalizados_men5",
+        "Filas": 4419,
+        "Suma": 283
+      },
+      {
+        "Departamento": "LA LIBERTAD",
+        "Indicador": "ira_no_neumonia",
+        "Filas": 4419,
+        "Suma": 84018
+      },
+      {
+        "Departamento": "LA LIBERTAD",
+        "Indicador": "neumonias_60mas",
+        "Filas": 4419,
+        "Suma": 2020
+      },
+      {
+        "Departamento": "LA LIBERTAD",
+        "Indicador": "neumonias_men5",
+        "Filas": 4419,
+        "Suma": 733
+      }
+    ],
+    "operadores": [
+      "Stream Aggregate",
+      "Sort",
+      "Parallelism",
+      "Hash Match",
+      "Clustered Index Scan"
+    ],
+    "lecturas_logicas_plan": 11345
+  },
+  "despues": {
+    "corridas_ms": [
+      14.919,
+      15.408,
+      14.96,
+      14.901,
+      15.385
+    ],
+    "mediana_ms": 14.96,
+    "resultados": [
+      {
+        "Departamento": "LA LIBERTAD",
+        "Indicador": "defunciones_60mas",
+        "Filas": 4419,
+        "Suma": 175
+      },
+      {
+        "Departamento": "LA LIBERTAD",
+        "Indicador": "defunciones_men5",
+        "Filas": 4419,
+        "Suma": 10
+      },
+      {
+        "Departamento": "LA LIBERTAD",
+        "Indicador": "hospitalizados_60mas",
+        "Filas": 4419,
+        "Suma": 654
+      },
+      {
+        "Departamento": "LA LIBERTAD",
+        "Indicador": "hospitalizados_men5",
+        "Filas": 4419,
+        "Suma": 283
+      },
+      {
+        "Departamento": "LA LIBERTAD",
+        "Indicador": "ira_no_neumonia",
+        "Filas": 4419,
+        "Suma": 84018
+      },
+      {
+        "Departamento": "LA LIBERTAD",
+        "Indicador": "neumonias_60mas",
+        "Filas": 4419,
+        "Suma": 2020
+      },
+      {
+        "Departamento": "LA LIBERTAD",
+        "Indicador": "neumonias_men5",
+        "Filas": 4419,
+        "Suma": 733
+      }
+    ],
+    "operadores": [
+      "Sort",
+      "Hash Match",
+      "Index Seek"
+    ],
+    "lecturas_logicas_plan": 281
+  }
+}

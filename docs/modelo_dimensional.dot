@@ -1,0 +1,16 @@
+digraph DataSalud {
+ graph [rankdir=LR, bgcolor="white", pad=0.16, nodesep=.22, ranksep=.56, splines=polyline, fontname="Liberation Sans"];
+ node [shape=box, style="rounded,filled", color="#597580", fontname="Liberation Sans", fontsize=13, fillcolor="#EDF4F4",fontcolor="#173640",margin=".13,.08"];
+ edge [color="#617D85",arrowsize=.67];
+ periodo [label="DimPeriodo\nAño y semana"];
+ lugar [label="DimUbicacion\nUbigeo y territorio"];
+ diagnostico [label="DimDiagnostico\nClasificación clínica"];
+ edad [label="DimGrupoEtario\nGrupo de edad"];
+ indicador [label="DimIndicador\nCódigo y etiqueta"];
+ morbilidad [label="FactMorbilidad\nSubRegNt · Casos",fillcolor="#21565E",fontcolor="white"];
+ ipress [label="DimIPRESS\nCódigo y nombre"];
+ establecimiento [label="FactIPRESS\nUna fila por establecimiento",fillcolor="#21565E",fontcolor="white"];
+ {rank=same;periodo;lugar;diagnostico;edad;indicador}
+ periodo -> morbilidad; lugar -> morbilidad; diagnostico -> morbilidad; edad -> morbilidad; indicador -> morbilidad;
+ lugar -> ipress; ipress -> establecimiento;
+}

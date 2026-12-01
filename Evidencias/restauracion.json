@@ -1,0 +1,17 @@
+{
+  "cadena": [
+    "FULL",
+    "DIFFERENTIAL"
+  ],
+  "verifyonly": "ambos con CHECKSUM",
+  "dbcc_checkdb": "completado sin errores",
+  "resultado": [
+    {
+      "Base": "DataSalud_EF_Prueba_E4AFF51C7BF04D4E85861EEFB27C0C89",
+      "Estado": "ONLINE",
+      "FilasMorbilidad": 748615,
+      "Suma": 3960488,
+      "IPRESS": 677
+    }
+  ]
+}

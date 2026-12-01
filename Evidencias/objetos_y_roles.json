@@ -1,0 +1,55 @@
+{
+  "anios_probados": [
+    1899,
+    2000,
+    2101,
+    null
+  ],
+  "fn_anio_valido": [
+    false,
+    true,
+    false,
+    false
+  ],
+  "log_dml": [
+    {
+      "Tabla": "IPRESS",
+      "Operacion": "INSERT",
+      "Clave": "PRUEBA-EF",
+      "Filas": 1
+    },
+    {
+      "Tabla": "IPRESS",
+      "Operacion": "UPDATE",
+      "Clave": "PRUEBA-EF",
+      "Filas": 1
+    },
+    {
+      "Tabla": "IPRESS",
+      "Operacion": "DELETE",
+      "Clave": "PRUEBA-EF",
+      "Filas": 1
+    }
+  ],
+  "error_integridad_negativo": 51001,
+  "roles": [
+    {
+      "usuario": "prueba_admin",
+      "accion_permitida": "EXEC dbo.usp_CargarIPRESS",
+      "accion_denegada": "DELETE FROM dbo.LogAuditoria WHERE 1=0",
+      "error_denegacion": 229
+    },
+    {
+      "usuario": "prueba_analista",
+      "accion_permitida": "SELECT TOP(1) Casos FROM dw.vMorbilidad",
+      "accion_denegada": "UPDATE dbo.Morbilidad SET Casos=0 WHERE 1=0",
+      "error_denegacion": 229
+    },
+    {
+      "usuario": "prueba_auditor",
+      "accion_permitida": "SELECT TOP(1) Id FROM dbo.LogAuditoria",
+      "accion_denegada": "DELETE FROM dbo.LogAuditoria WHERE 1=0",
+      "error_denegacion": 229
+    }
+  ]
+}

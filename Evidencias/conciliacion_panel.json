@@ -1,0 +1,12 @@
+{
+  "grupos_anio_ubigeo": 2160,
+  "indicadores_por_grupo": 7,
+  "territorios": 84,
+  "igualdad_exacta": true,
+  "kpis_sanitarios": {
+    "neumonias_men5": 32855,
+    "neumonias_60mas": 17600,
+    "hospitalizados_men5": 10921,
+    "defunciones_60mas": 2694
+  }
+}

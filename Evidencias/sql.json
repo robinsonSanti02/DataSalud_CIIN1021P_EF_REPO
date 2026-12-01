@@ -1,0 +1,170 @@
+{
+  "corridas_ms": [
+    55.881,
+    56.857,
+    54.932,
+    54.767,
+    54.75
+  ],
+  "mediana_ms": 54.932,
+  "resultados": [
+    {
+      "anio": 2000,
+      "departamento": "LA LIBERTAD",
+      "filas": 27356,
+      "suma": 147087
+    },
+    {
+      "anio": 2001,
+      "departamento": "LA LIBERTAD",
+      "filas": 27398,
+      "suma": 142918
+    },
+    {
+      "anio": 2002,
+      "departamento": "LA LIBERTAD",
+      "filas": 28546,
+      "suma": 189865
+    },
+    {
+      "anio": 2003,
+      "departamento": "LA LIBERTAD",
+      "filas": 29540,
+      "suma": 216795
+    },
+    {
+      "anio": 2004,
+      "departamento": "LA LIBERTAD",
+      "filas": 29330,
+      "suma": 199978
+    },
+    {
+      "anio": 2005,
+      "departamento": "LA LIBERTAD",
+      "filas": 29155,
+      "suma": 216509
+    },
+    {
+      "anio": 2006,
+      "departamento": "LA LIBERTAD",
+      "filas": 29302,
+      "suma": 225913
+    },
+    {
+      "anio": 2007,
+      "departamento": "LA LIBERTAD",
+      "filas": 28980,
+      "suma": 233954
+    },
+    {
+      "anio": 2008,
+      "departamento": "LA LIBERTAD",
+      "filas": 30044,
+      "suma": 236880
+    },
+    {
+      "anio": 2009,
+      "departamento": "LA LIBERTAD",
+      "filas": 29288,
+      "suma": 227202
+    },
+    {
+      "anio": 2010,
+      "departamento": "LA LIBERTAD",
+      "filas": 29540,
+      "suma": 214130
+    },
+    {
+      "anio": 2011,
+      "departamento": "LA LIBERTAD",
+      "filas": 29281,
+      "suma": 171293
+    },
+    {
+      "anio": 2012,
+      "departamento": "LA LIBERTAD",
+      "filas": 29638,
+      "suma": 158523
+    },
+    {
+      "anio": 2013,
+      "departamento": "LA LIBERTAD",
+      "filas": 29372,
+      "suma": 165717
+    },
+    {
+      "anio": 2014,
+      "departamento": "LA LIBERTAD",
+      "filas": 29519,
+      "suma": 149072
+    },
+    {
+      "anio": 2015,
+      "departamento": "LA LIBERTAD",
+      "filas": 29064,
+      "suma": 137127
+    },
+    {
+      "anio": 2016,
+      "departamento": "LA LIBERTAD",
+      "filas": 29085,
+      "suma": 144476
+    },
+    {
+      "anio": 2017,
+      "departamento": "LA LIBERTAD",
+      "filas": 28903,
+      "suma": 132024
+    },
+    {
+      "anio": 2018,
+      "departamento": "LA LIBERTAD",
+      "filas": 29414,
+      "suma": 138625
+    },
+    {
+      "anio": 2019,
+      "departamento": "LA LIBERTAD",
+      "filas": 29596,
+      "suma": 130048
+    },
+    {
+      "anio": 2020,
+      "departamento": "LA LIBERTAD",
+      "filas": 22197,
+      "suma": 37714
+    },
+    {
+      "anio": 2021,
+      "departamento": "LA LIBERTAD",
+      "filas": 25977,
+      "suma": 38930
+    },
+    {
+      "anio": 2022,
+      "departamento": "LA LIBERTAD",
+      "filas": 28217,
+      "suma": 71758
+    },
+    {
+      "anio": 2023,
+      "departamento": "LA LIBERTAD",
+      "filas": 29337,
+      "suma": 76532
+    },
+    {
+      "anio": 2024,
+      "departamento": "LA LIBERTAD",
+      "filas": 29603,
+      "suma": 69525
+    },
+    {
+      "anio": 2025,
+      "departamento": "LA LIBERTAD",
+      "filas": 30933,
+      "suma": 87893
+    }
+  ],
+  "motor": "SQL Server 16.0.4325.4",
+  "edicion": "Developer Edition (64-bit)"
+}

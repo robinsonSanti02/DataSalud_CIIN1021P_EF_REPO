@@ -1,0 +1,33 @@
+{
+  "motor": "MongoDB 9.0.4",
+  "origen": "MINSA-IRA",
+  "autenticacion_verificada": true,
+  "usuarios_autenticados": 1,
+  "provincias": 12,
+  "documento_leido": {
+    "_id": "IRA-LL-2000-2025-TRUJILLO",
+    "provincia": "TRUJILLO",
+    "departamento": "LA LIBERTAD",
+    "periodo": {
+      "desde": 2000,
+      "hasta": 2025
+    },
+    "origen": "MINSA-IRA",
+    "filas_fuente": 16394,
+    "medidas": {
+      "ira_no_neumonia": 1830023,
+      "neumonias_men5": 16257,
+      "neumonias_60mas": 10500,
+      "hospitalizados_men5": 5893,
+      "hospitalizados_60mas": 4919,
+      "defunciones_men5": 130,
+      "defunciones_60mas": 2026
+    }
+  },
+  "documentos_fuente": 106945,
+  "create": 1,
+  "read": 1,
+  "update": 1,
+  "delete": 1,
+  "original_conservado": true
+}

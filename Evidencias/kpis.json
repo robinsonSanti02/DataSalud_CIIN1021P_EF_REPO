@@ -1,0 +1,28 @@
+{
+  "periodo": "2000-2025",
+  "fuente": "Datos/ira_region.csv; dw.vMorbilidad; dataset MINSA de vigilancia IRA",
+  "responsable_actualizacion": "Analista de datos de DIRESA La Libertad, después de cada ETL conciliado",
+  "control_calidad": "Conteos enteros no negativos; clave territorial-temporal validada; no interpretar como personas únicas ni como tasa",
+  "indicadores": {
+    "neumonias_men5": {
+      "nombre": "Neumonía en menores de 5 años",
+      "formula": "SUM(Casos) WHERE Indicador='neumonias_men5'",
+      "valor": 32855
+    },
+    "neumonias_60mas": {
+      "nombre": "Neumonía en personas de 60 años a más",
+      "formula": "SUM(Casos) WHERE Indicador='neumonias_60mas'",
+      "valor": 17600
+    },
+    "hospitalizados_men5": {
+      "nombre": "Hospitalizaciones en menores de 5 años",
+      "formula": "SUM(Casos) WHERE Indicador='hospitalizados_men5'",
+      "valor": 10921
+    },
+    "defunciones_60mas": {
+      "nombre": "Defunciones en personas de 60 años a más",
+      "formula": "SUM(Casos) WHERE Indicador='defunciones_60mas'",
+      "valor": 2694
+    }
+  }
+}

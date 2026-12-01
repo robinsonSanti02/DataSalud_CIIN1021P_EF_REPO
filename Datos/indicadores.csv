@@ -1,0 +1,8 @@
+indicador,etiqueta,diagnostico,grupo_etario
+ira_no_neumonia,IRA sin neumonía,IRA sin neumonía,No aplica
+neumonias_men5,Neumonía en menores de 5 años,Neumonía,Menores de 5 años
+neumonias_60mas,Neumonía de 60 años a más,Neumonía,60 años a más
+hospitalizados_men5,Hospitalizaciones en menores de 5 años,Hospitalización,Menores de 5 años
+hospitalizados_60mas,Hospitalizaciones de 60 años a más,Hospitalización,60 años a más
+defunciones_men5,Defunciones en menores de 5 años,Defunción,Menores de 5 años
+defunciones_60mas,Defunciones de 60 años a más,Defunción,60 años a más

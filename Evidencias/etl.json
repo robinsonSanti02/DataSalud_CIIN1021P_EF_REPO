@@ -1,0 +1,63 @@
+{
+  "filas_hecho": 748615,
+  "suma": 3960488,
+  "ipress": 677,
+  "dimensiones": {
+    "DimPeriodo": 1358,
+    "DimUbicacion": 84,
+    "DimDiagnostico": 4,
+    "DimGrupoEtario": 3,
+    "DimIndicador": 7,
+    "DimIPRESS": 677
+  },
+  "log": [
+    {
+      "Id": 1,
+      "Proceso": "IPRESS",
+      "Estado": "CORRECTO",
+      "Leidas": 677,
+      "Insertadas": 677,
+      "Detalle": null
+    },
+    {
+      "Id": 2,
+      "Proceso": "MORBILIDAD",
+      "Estado": "CORRECTO",
+      "Leidas": 106945,
+      "Insertadas": 748615,
+      "Detalle": null
+    },
+    {
+      "Id": 3,
+      "Proceso": "DW",
+      "Estado": "CORRECTO",
+      "Leidas": 748615,
+      "Insertadas": 748615,
+      "Detalle": "Altas IPRESS: 677"
+    },
+    {
+      "Id": 4,
+      "Proceso": "IPRESS",
+      "Estado": "CORRECTO",
+      "Leidas": 677,
+      "Insertadas": 0,
+      "Detalle": null
+    },
+    {
+      "Id": 5,
+      "Proceso": "MORBILIDAD",
+      "Estado": "CORRECTO",
+      "Leidas": 106945,
+      "Insertadas": 0,
+      "Detalle": null
+    },
+    {
+      "Id": 6,
+      "Proceso": "DW",
+      "Estado": "CORRECTO",
+      "Leidas": 748615,
+      "Insertadas": 0,
+      "Detalle": "Altas IPRESS: 0"
+    }
+  ]
+}

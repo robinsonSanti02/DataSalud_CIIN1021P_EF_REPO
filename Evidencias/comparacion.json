@@ -1,0 +1,31 @@
+{
+  "grupos_iguales": 26,
+  "filas": 748615,
+  "suma": 3960488,
+  "SQL Server": {
+    "version": "SQL Server 16.0.4325.4",
+    "corridas_ms": [
+      55.881,
+      56.857,
+      54.932,
+      54.767,
+      54.75
+    ],
+    "mediana_ms": 54.932,
+    "min_ms": 54.75,
+    "max_ms": 56.857
+  },
+  "Spark": {
+    "version": "Apache Spark 4.0.1",
+    "corridas_ms": [
+      212.354,
+      284.885,
+      284.092,
+      230.843,
+      395.895
+    ],
+    "mediana_ms": 284.092,
+    "min_ms": 212.354,
+    "max_ms": 395.895
+  }
+}
