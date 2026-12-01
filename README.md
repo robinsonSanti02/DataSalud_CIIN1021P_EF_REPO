@@ -1,6 +1,6 @@
 # DataSalud Perú
 
-Proyecto integrador CIIN1021P para la DIRESA La Libertad. Equipo de la entrega: Robinson, Jazmin y Diego. Docente: Hugo Alejandro Mamanchura Lima.
+Proyecto integrador CIIN1021P para la DIRESA La Libertad. Equipo de la entrega: Robinson Santisteban, Diego Yzarra y Jazmin Canchari. Docente: Hugo Alejandro Mamanchura Lima.
 
 ## Abrir la demostración
 
